@@ -1,0 +1,12 @@
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\bin\Debug\Calculator-Pawelski.exe.config
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\bin\Debug\Calculator-Pawelski.exe
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\bin\Debug\Calculator-Pawelski.pdb
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator-Pawelski.csproj.AssemblyReference.cache
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator_Pawelski.FormCalculator.resources
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator_Pawelski.Properties.Resources.resources
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator-Pawelski.csproj.GenerateResource.cache
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator-Pawelski.csproj.CoreCompileInputs.cache
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator-Pawelski.exe
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator-Pawelski.pdb
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator-Pawelski.exe.config
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Calculator-Pawelski\obj\Debug\Calculator_Pawelski.FormSteps.resources

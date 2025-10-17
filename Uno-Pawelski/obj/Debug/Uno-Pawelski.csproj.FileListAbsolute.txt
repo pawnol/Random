@@ -1,0 +1,11 @@
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno-Pawelski.csproj.AssemblyReference.cache
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno_Pawelski.FormMain.resources
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno_Pawelski.Properties.Resources.resources
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno-Pawelski.csproj.GenerateResource.cache
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno-Pawelski.csproj.CoreCompileInputs.cache
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\bin\Debug\Uno-Pawelski.exe.config
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\bin\Debug\Uno-Pawelski.exe
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\bin\Debug\Uno-Pawelski.pdb
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno-Pawelski.exe
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno-Pawelski.pdb
+\\et-fileserver\staff\pawnol\Desktop\APCSP\Uno-Pawelski\obj\Debug\Uno-Pawelski.exe.config
